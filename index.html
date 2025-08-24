@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Like and Dislike</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+ 
+  <style>
+    body {
+      text-align: center;
+      padding-top: 100px;
+      background-color: rgb(108, 243, 198);
+      font-family: Arial, sans-serif;
+    }
+    .btn-container {
+      display: inline-flex;
+      flex-direction: column;   /* icon mela, number keela */
+      align-items: center;
+      margin: 20px;
+    }
+    .btn-container i {
+      font-size: 50px;
+      cursor: pointer;
+      margin-bottom: 8px;
+      transition: transform 0.2s;
+    }
+    .btn-container i:hover {
+      transform: translateY(9px);
+    }
+    #like {
+      color: green;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    #dislike {
+      color: red;
+      font-size: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h2>Like and Dislike</h2>
+  
+  <div>
+    <!-- Like -->
+    <div class="btn-container">
+      <i class="fa-solid fa-thumbs-up" id="one"></i>
+      <span id="like">0</span>
+    </div>
+
+    <!-- Dislike -->
+    <div class="btn-container">
+      <i class="fa-regular fa-thumbs-down" id="two"></i>
+      <span id="dislike">0</span>
+    </div>
+  </div>
+
+</body>
+</html>
+
+ 
+
+    
+    <script>
+        const likeImg = document.getElementById('one')
+        const dislikeImg = document.getElementById('two')
+
+    const likeCountEl = document.getElementById('like')
+      const dislikeCountEl = document.getElementById('dislike')
+
+      let like = 0
+      let dislike = 0
+
+
+      likeImg.addEventListener('click', () => {
+        like++
+        likeCountEl.textContent = like
+      })
+
+      // Dislike click
+      dislikeImg.addEventListener('click', () => {
+        dislike++
+        dislikeCountEl.textContent = dislike
+      })
+
+
+    </script>
+</body>
+</html>
